@@ -1,5 +1,7 @@
 package br.ifes.projetosistemas.calculadora.dto;
 
+import br.ifes.projetosistemas.calculadora.model.operation.IOperation;
+
 public class RequestDTO {
 
     public int getOpcao() {
@@ -29,12 +31,15 @@ public class RequestDTO {
     private int opcao;
     private int valor1;
     private int valor2;
-    public RequestDTO(int opcao, int valor1, int valor2) {
+    private Class<? extends IOperation> op;
+    public RequestDTO(int opcao, int valor1, int valor2, Class<? extends IOperation> op) {
         this.opcao = opcao;
         this.valor1 = valor1;
         this.valor2 = valor2;
+        this.op = op;
     }
 
-
-
+    public Class<? extends IOperation> getOperationClass() {
+        return op;
+    }
 }

@@ -1,12 +1,11 @@
-package br.ifes.projetosistemas.calculadora.view;
+package src.br.ifes.projetosistemas.calculadora.view;
 
-import br.ifes.projetosistemas.calculadora.dto.RequestDTO;
-import br.ifes.projetosistemas.calculadora.dto.ResponseDTO;
-import br.ifes.projetosistemas.calculadora.model.ICalc;
+import src.br.ifes.projetosistemas.calculadora.dto.RequestDTO;
+import src.br.ifes.projetosistemas.calculadora.dto.ResponseDTO;
 
 import java.util.*;
 
-import br.ifes.projetosistemas.calculadora.model.operation.IOperation;
+import src.br.ifes.projetosistemas.calculadora.model.operation.IOperation;
 import org.reflections.Reflections;
 
 public class Menu {
@@ -55,10 +54,8 @@ public class Menu {
         System.out.println("Escolha a operação:");
     }
 
-
-
     public void showResult (ResponseDTO responseDTO){
-        System.out.println("O Resultado é: "+responseDTO.getResult());
+        System.out.println("O Resultado é: "+ responseDTO.getResult());
     }
 }
 

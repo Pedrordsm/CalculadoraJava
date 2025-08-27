@@ -1,4 +1,4 @@
-package br.ifes.projetosistemas.calculadora.model.operation;
+package src.br.ifes.projetosistemas.calculadora.model.operation;
 
 public class Somar implements IOperation{
 
